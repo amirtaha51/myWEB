@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وب‌سایت حرفه‌ای — نمونه‌کار</title>
+  <link rel="stylesheet" href="style1.css">
+  <meta name="description" content="نمونه‌کار حرفه‌ای با طراحی مدرن، انیمیشن‌های نرم، حالت تیره/روشن، پروژه‌ها، بلاگ و فرم تماس.">
+</head>
+<body>
+  <!-- هدر و ناوبری -->
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="خانه">
+        <span class="brand-logo" aria-hidden="true">★</span>
+        <span class="brand-text">Amir.dev</span>
+      </a>
+      <nav class="menu" aria-label="منو اصلی">
+        <button class="hamburger" aria-label="باز کردن منوی موبایل">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="menu-list">
+          <li><a href="#home">خانه</a></li>
+          <li><a href="#about">درباره</a></li>
+          <li><a href="#skills">مهارت‌ها</a></li>
+          <li><a href="#projects">پروژه‌ها</a></li>
+          <li><a href="#blog">بلاگ</a></li>
+          <li><a href="#testimonials">نظرات</a></li>
+          <li><a href="#contact">تماس</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" aria-label="تغییر حالت تیره/روشن">🌙</button>
+    </div>
+  </header>
+
+  <!-- سکشن قهرمان -->
+  <section id="home" class="hero section">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1 class="gradient-text reveal">سلام، من امیرم</h1>
+        <p class="subtitle reveal delay-1">
+          طراح و توسعه‌دهنده وب با تمرکز روی عملکرد، تجربه کاربری و دید بصری.
+        </p>
+        <p class="typing reveal delay-2">ساخت سایت‌های سریع، زیبا و قابل توسعه.</p>
+        <div class="hero-actions reveal delay-3">
+          <a class="btn primary" href="#projects">دیدن پروژه‌ها</a>
+          <a class="btn ghost" href="#contact">ارتباط با من</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal delay-2" aria-hidden="true">
+        <!-- آرت SVG مولد -->
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="blob">
+          <defs>
+            <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7F5AF0"/>
+              <stop offset="100%" stop-color="#2CB67D"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#grad)">
+            <animate attributeName="d" dur="12s" repeatCount="indefinite"
+              values="
+              M38.6,-55.2C48.6,-46.1,54.9,-33.5,61.9,-19.4C68.9,-5.2,76.6,10.5,71.6,22.1C66.6,33.7,48.9,41.1,33.7,50.5C18.5,59.9,5.8,71.2,-8.5,73.1C-22.8,75,-45.6,67.5,-57.2,51.1C-68.8,34.8,-69.2,9.5,-65.7,-13.6C-62.2,-36.7,-54.7,-57.5,-41.2,-66.9C-27.7,-76.4,-8.2,-74.4,6.4,-66.3C21,-58.1,31.6,-43.9,38.6,-55.2Z;
+              M34.1,-47.6C46.2,-39.8,58.7,-32.8,63.3,-21.7C67.9,-10.7,64.6,4.4,58.4,18C52.3,31.6,43.2,43.7,31.5,52.3C19.8,60.9,5.5,66,-9.7,68.1C-24.8,70.2,-49.7,69.3,-60.1,56.9C-70.4,44.6,-66.1,20.9,-61.1,0.4C-56.2,-20.1,-50.5,-40.2,-39.1,-49C-27.7,-57.8,-10.8,-55.3,2.3,-51.8C15.5,-48.3,31.9,-44.6,34.1,-47.6Z;
+              M38.6,-55.2C48.6,-46.1,54.9,-33.5,61.9,-19.4C68.9,-5.2,76.6,10.5,71.6,22.1C66.6,33.7,48.9,41.1,33.7,50.5C18.5,59.9,5.8,71.2,-8.5,73.1C-22.8,75,-45.6,67.5,-57.2,51.1C-68.8,34.8,-69.2,9.5,-65.7,-13.6C-62.2,-36.7,-54.7,-57.5,-41.2,-66.9C-27.7,-76.4,-8.2,-74.4,6.4,-66.3C21,-58.1,31.6,-43.9,38.6,-55.2Z"/>
+          </path>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- درباره -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">درباره من</h2>
+      <div class="about-grid">
+        <div class="card glass reveal">
+          <h3>کی هستم</h3>
+          <p>
+            توسعه‌دهنده فرانت‌اند با علاقه به انیمیشن‌های ظریف، کد تمیز و تجربه کاربری عالی. همیشه دنبال راه‌حل‌های ساده برای مسائل پیچیده‌ام.
+          </p>
+        </div>
+        <div class="card glass reveal">
+          <h3>چه کار می‌کنم</h3>
+          <p>
+            طراحی رابط‌ها با HTML/CSS، ساخت تعامل‌ها با JS، بهینه‌سازی عملکرد، ریسپانسیو، و همکاری نزدیک با تیم‌ها برای تحویل سریع و باکیفیت.
+          </p>
+        </div>
+        <div class="card glass reveal">
+          <h3>ارزش‌ها</h3>
+          <p>
+            شفافیت، سادگی در پیچیدگی، یادگیری مداوم، و احترام به کاربران. هر پیکسل باید دلیل داشته باشد.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- مهارت‌ها -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">مهارت‌ها</h2>
+      <div class="skills-grid">
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>HTML5</span><span>پایه تا پیشرفته</span>
+          </div>
+          <div class="progress"><span style="width:90%"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>CSS3</span><span>Flex/Grid/Anim</span>
+          </div>
+          <div class="progress"><span style="width:88%"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>JavaScript</span><span>DOM/ES6</span>
+          </div>
+          <div class="progress"><span style="width:82%"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>Performance</span><span>بهینه‌سازی</span>
+          </div>
+          <div class="progress"><span style="width:75%"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- پروژه‌ها -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">پروژه‌ها</h2>
+      <div class="projects-grid">
+        <!-- آیتم‌ها به‌صورت پویا با JS اضافه می‌شوند -->
+      </div>
+    </div>
+  </section>
+
+  <!-- بلاگ -->
+  <section id="blog" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">بلاگ</h2>
+      <div class="blog-grid">
+        <article class="card reveal">
+          <h3>چرا سادگی برنده است</h3>
+          <p>طراحی مینیمال، سریع‌تر فهمیده می‌شود و کمتر خطا می‌کند. سادگی را دست‌کم نگیرید.</p>
+          <a class="link" href="#">ادامه مطلب →</a>
+        </article>
+        <article class="card reveal">
+          <h3>انیمیشن‌های مؤثر</h3>
+          <p>حرکت باید معنا داشته باشد؛ افراط نکنید. میکرو‌اینترکشن‌ها تجربه را انسانی‌تر می‌کنند.</p>
+          <a class="link" href="#">ادامه مطلب →</a>
+        </article>
+        <article class="card reveal">
+          <h3>عملکرد مهم‌تر از همه</h3>
+          <p>کاربر صفحه سریع می‌خواهد. اندازه‌ها را کم کنید، کش را درست کنید، بارگذاری تنبل را جدی بگیرید.</p>
+          <a class="link" href="#">ادامه مطلب →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- نظرات -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">نظرات</h2>
+      <div class="carousel">
+        <div class="slide active">
+          <p>«همکاری با امیر عالی بود؛ تحویل سریع و کیفیت بالا.»</p>
+          <span class="author">— مدیر محصول</span>
+        </div>
+        <div class="slide">
+          <p>«کد تمیز و مستندسازی خیلی خوب. توصیه می‌کنم.»</p>
+          <span class="author">— لید فرانت‌اند</span>
+        </div>
+        <div class="slide">
+          <p>«تجربه کاربری سایت‌هاش واقعاً ممتاز بود.»</p>
+          <span class="author">— طراح UI</span>
+        </div>
+        <div class="controls">
+          <button class="prev" aria-label="قبلی">‹</button>
+          <button class="next" aria-label="بعدی">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تماس -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">تماس با من</h2>
+      <form class="contact-form card reveal" novalidate>
+        <div class="field">
+          <label for="name">نام</label>
+          <input id="name" name="name" type="text" placeholder="نام شما">
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="email">ایمیل</label>
+          <input id="email" name="email" type="email" placeholder="example@mail.com">
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="message">پیام</label>
+          <textarea id="message" name="message" rows="5" placeholder="سلام!"></textarea>
+          <small class="error"></small>
+        </div>
+        <div class="actions">
+          <button class="btn primary" type="submit">ارسال</button>
+          <span class="form-status" aria-live="polite"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- فوتر -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 Amir.dev — همه حقوق محفوظ است.</p>
+      <div class="socials">
+        <a class="social" href="#" aria-label="گیت‌هاب">GH</a>
+        <a class="social" href="#" aria-label="لینکدین">IN</a>
+        <a class="social" href="#" aria-label="توئیتر">TW</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- دکمه بازگشت به بالا -->
+  <button class="to-top" aria-label="بازگشت به بالا">↑</button>
+
+  <script src="script1.js"></script>
+</body>
+</html>
